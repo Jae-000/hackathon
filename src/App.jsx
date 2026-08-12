@@ -8,10 +8,10 @@ function App() {
   const [activeNav, setActiveNav] = useState('nav1')
 
   const navItems = [
-    { id: 'nav1', label: '네비게이션 1' },
-    { id: 'nav2', label: '네비게이션 2' },
-    { id: 'nav3', label: '네비게이션 3' },
-    { id: 'nav4', label: '네비게이션 4' },
+    { id: 'nav1', label: '버튼 1' },
+    { id: 'nav2', label: '버튼 2' },
+    { id: 'nav3', label: '버튼 3' },
+    { id: 'nav4', label: '버튼 4' },
   ]
 
   return (
