@@ -17,7 +17,7 @@ function Header({ navItems, activeNav, setActiveNav }) {
           <div className="logo-icon">
             <Sparkles size={22} />
           </div>
-          <span className="logo-text">Test<span className="text-gradient">Site</span></span>
+          <span className="logo-text">해커<span className="text-gradient">톤</span></span>
         </div>
 
         {/* Right: Navigation Items */}

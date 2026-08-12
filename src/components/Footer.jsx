@@ -8,20 +8,20 @@ function Footer() {
         <div className="footer-info">
           <div className="footer-brand">
             <Sparkles size={20} className="text-gradient" />
-            <span className="footer-title">TestSite</span>
+            <span className="footer-title">해커톤</span>
           </div>
           <p className="footer-desc">
-            깔끔하고 반응형인 테스트 웹사이트입니다. Header, Body, Footer 구조로 제작되었습니다.
+            깔끔하고 반응형인 해커톤 테스트 웹사이트입니다. Header, Body, Footer 구조로 제작되었습니다.
           </p>
         </div>
 
         {/* Right: Quick Links / Contact Info */}
         <div className="footer-meta">
           <div className="meta-item">
-            <Globe size={16} /> <span>www.testsite-demo.com</span>
+            <Globe size={16} /> <span>www.hackathon-demo.com</span>
           </div>
           <div className="meta-item">
-            <Mail size={16} /> <span>support@testsite.com</span>
+            <Mail size={16} /> <span>support@hackathon.com</span>
           </div>
           <div className="meta-item">
             <Shield size={16} /> <span>개인정보 처리방침 | 이용약관</span>
@@ -30,7 +30,7 @@ function Footer() {
       </div>
 
       <div className="footer-copyright">
-        <p>© 2026 TestSite All rights reserved. Built with React & Vanilla CSS.</p>
+        <p>© 2026 해커톤 All rights reserved. Built with React & Vanilla CSS.</p>
       </div>
     </footer>
   )
